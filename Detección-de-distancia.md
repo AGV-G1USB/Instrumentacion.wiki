@@ -38,24 +38,21 @@ Una de las características de este sensor, es que para distancias menores a 10c
 
 El proceso a seguir del sensor infrarrojo para detectar un objeto se muestra en la Fig
 
+![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Tabla%20de%20valores%20caracter%C3%ADsticos%20del%20Sharp%20objeto%20blanco.JPG)
 
-![Caracterizaciones Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Tabla%20caracteristicas%20sharp.JPG)
-
-_**Tabla 1: Características del sensor Sharp.**_
 ##
-![Grafico caracterizaciones Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Grafico%20Caracteristicas%20Sharp.JPG)
+![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20blanco.JPG)
 
-_**Gráfico 1: Características de salida del sensor Sharp.**_
 ##
 Los valores de tensión obtenidos sobrepasan los 3V, por lo que se debe pasar este sensor por el canal de acondicionamiento y de esta manera tener valores de tensión menores, así proteger el DEMOQE.
 
-![Tabla Sharp luego del canal de acondicionamiento](https://github.com/Lira-Electronica/HardwareL/blob/master/Tabla%20Caracteristicas%20Sharp%20luego%20del%20canal%20de%20acondicionamiento.JPG)
+![Tabla Sharp rojo](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Tabla%20de%20valores%20caracter%C3%ADsticos%20del%20Sharp%20objeto%20rojo.JPG)
 
-_**Tabla 2: Características del sensor Sharp en la salida del canal de acondicionamiento.**_
+
 ##
-![Grafico Sharp luego del canal de acondicionamiento](https://github.com/Lira-Electronica/HardwareL/blob/master/Grafico%20Caracteristicas%20Sharp%20luego%20del%20canal%20de%20acondicionamiento.JPG)
+![Grafico Sharp luego del canal de acondicionamiento](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20rojo.JPG)
 
-_**Gráfico 2: Características de salida del sensor Sharp.**_
+
 ##
 Luego de verificar que el voltaje no sobrepasara los 3V, se procedió a conectar el sensor con la etapa del canal de adquisición al DEMOQE, así obtener valores ADC para cada medida. Con el voltaje correspondiente a distintas distancias elegidas como referencia, se tomó el valor de ADC obtenido para cada uno. Así, se realizó una tabla para graficar los valores de distancia vs. ADC y se halló la ecuación de la tendencia exponencial de esta curva.
 
