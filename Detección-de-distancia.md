@@ -62,29 +62,7 @@ Luego, se realizaron las medidas correspondientes para una pelota de anime pinta
 _**Figura 6: Curva característica del sensor para una superficie roja chavista.**_
 
 ##
-Luego de verificar que el voltaje no sobrepasara los 3V, se procedió a conectar el sensor con la etapa del canal de adquisición al DEMOQE, así obtener valores ADC para cada medida. Con el voltaje correspondiente a distintas distancias elegidas como referencia, se tomó el valor de ADC obtenido para cada uno. Así, se realizó una tabla para graficar los valores de distancia vs. ADC y se halló la ecuación de la tendencia exponencial de esta curva.
 
-En primer lugar, para la columna derecha correspondiente a los sonidos naturales:
 
-![Tabla sonidos naturales](https://github.com/Lira-Electronica/HardwareL/blob/master/Tabla%20Sharp%20Sonidos%20Naturales1.JPG)
-
-_**Tabla 3: Valores para el sensor de sonidos naturales.**_
-##
-![Grafico sonidos naturales](https://github.com/Lira-Electronica/HardwareL/blob/master/Grafico%20Sharp%20Sonidos%20Naturales1.JPG)
-
-_**Gráfico 3: Medidas de ADC vs Distancias del Sensor correspondiente a los Sonidos Naturales.**_
-##
 La ecuación exponencial obtenida es![ecuacion naturales](https://github.com/Lira-Electronica/HardwareL/blob/master/ecuacion%20para%20la%20caracterizacion%20sensor%20sharp%20naturales.JPG), con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
 
-Luego, para la columna izquierda de los sonidos sostenidos, se hicieron las mismas mediciones hechas para la columna derecha:
-
-![Tabla sonidos sostenidos](https://github.com/Lira-Electronica/HardwareL/blob/master/Tabla%20Sharp%20Sonidos%20Sostenidos1.JPG)
-
-_**Tabla 4: Valores para el sensor de sonidos sostenidos.**_
-
-
-![Grafico sonidos sostenidos](https://github.com/Lira-Electronica/HardwareL/blob/master/Grafico%20Sharp%20Sonidos%20Sostenidos1.JPG)
-
-_**Gráfico 4: Medidas de ADC vs Distancias del Sensor correspondiente a los Sonidos Sostenidos.**_
-##
-La ecuación exponencial en este caso es ![ecuacion sostenidos](https://github.com/Lira-Electronica/HardwareL/blob/master/ecuacion%20para%20la%20caracterizacion%20sensor%20sharp%20sostenidos.JPG), con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
