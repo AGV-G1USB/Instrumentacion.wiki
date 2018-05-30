@@ -18,12 +18,12 @@ _**Datasheet 2: Características del Sensor infrarrojo Sharp**_
 
 ![Diagrama Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Diagrama%20de%20Bloques%20de%20Sharp.JPG)
 
-_**Figura 1: Diagrama de Bloques del Sensor Infrarrojo Sharp(Imagen)**_
+_**Figura 1: Diagrama de Bloques del Sensor Infrarrojo Sharp**_
 ##
 
 ![Conexiones Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Sharp%20Conexiones.JPG)
 
-_**Figura 2: Imagen del Sensor Infrarrojo Sharp (Imagen)**_
+_**Figura 2: Imagen del Sensor Infrarrojo Sharp**_
 ##
 
 Inicialmente, se conoce que el voltaje máximo que proporciona el sensor, puede llegar a 3.3V, por lo que se debe utilizar un circuito de acondicionamiento para verificar que no sobrepase los 3V que soporta el Microcontrolador. Se utilizó la siguiente configuración:
@@ -32,6 +32,7 @@ Inicialmente, se conoce que el voltaje máximo que proporciona el sensor, puede 
 ![Conexiones Sharp](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Conexiones%20del%20sensor%20Sharp%20%2B%20Circuito%20de%20Acondicionamiento.PNG)
 
 _**Figura 3: Conexiones del sensor.**_
+
 ##
 La curva característica del sensor propuesta por el fabricante para papel blanco y papel gris, decribe que para distancias menores a 10cm los valores de tensión obtenidos tienen altas variaciones y por lo tanto no se suele utilizar este rango de distancias como referencia para la detección del objeto. Estas variaciones se observan en la Figura 4.
 
@@ -39,24 +40,22 @@ La curva característica del sensor propuesta por el fabricante para papel blanc
 
 _**Figura 4: Curva característica del sensor.**_
 
+##
 En este caso, se realizó la caracterización del sensor para dos objetos distintos a fin de comparar el comportamiento del sensor ante distintas estimulaciones ópticas dependientes de las características de forma, color y tipo de material. 
 
 Primero, se realizaron las medidas correspondientes para una hoja de papel, considerando el circuito de acondicionamiento mostrado en la Figura 3. Así, se obtuvieron los valores mostrados en la Tabla 1, y se obtuvo que la curva descrita en la Figura 5, es similar a la propuesta por el fabricante, pero presenta una caída de voltaje aportada por el divisor de tensión. 
 
 ![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Tabla%20de%20valores%20caracter%C3%ADsticos%20del%20Sharp%20objeto%20blanco.JPG)
 
-##
 ![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20blanco.JPG)
 
 _**Figura 5: Curva característica del sensor para una superficie blanca.**_
 
 ##
-Los valores de tensión obtenidos sobrepasan los 3V, por lo que se debe pasar este sensor por el canal de acondicionamiento y de esta manera tener valores de tensión menores, así proteger el DEMOQE.
+
 
 ![Tabla Sharp rojo](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Tabla%20de%20valores%20caracter%C3%ADsticos%20del%20Sharp%20objeto%20rojo.JPG)
 
-
-##
 ![Grafico Sharp luego del canal de acondicionamiento](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20rojo.JPG)
 
 
@@ -80,7 +79,8 @@ Luego, para la columna izquierda de los sonidos sostenidos, se hicieron las mism
 ![Tabla sonidos sostenidos](https://github.com/Lira-Electronica/HardwareL/blob/master/Tabla%20Sharp%20Sonidos%20Sostenidos1.JPG)
 
 _**Tabla 4: Valores para el sensor de sonidos sostenidos.**_
-##
+
+
 ![Grafico sonidos sostenidos](https://github.com/Lira-Electronica/HardwareL/blob/master/Grafico%20Sharp%20Sonidos%20Sostenidos1.JPG)
 
 _**Gráfico 4: Medidas de ADC vs Distancias del Sensor correspondiente a los Sonidos Sostenidos.**_
