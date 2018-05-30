@@ -64,5 +64,7 @@ _**Figura 6: Curva característica del sensor para una superficie roja chavista.
 ##
 
 
-La ecuación exponencial obtenida es![ecuacion naturales](https://github.com/Lira-Electronica/HardwareL/blob/master/ecuacion%20para%20la%20caracterizacion%20sensor%20sharp%20naturales.JPG), con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
+La ecuación exponencial obtenida es![ecuacion color blanco](https://github.com/AGV-G1USB/Instrumentacion/blob/master/ecuacion%20para%20el%20color%20blanco.png), con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
+
+La ecuación exponencial obtenida es![ecuacion color rojo chavista](https://github.com/AGV-G1USB/Instrumentacion/blob/master/ecuacion%20para%20el%20color%20rojo.png), con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
 
