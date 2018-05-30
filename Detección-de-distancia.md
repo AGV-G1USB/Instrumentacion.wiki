@@ -52,12 +52,14 @@ Primero, se realizaron las medidas correspondientes para una hoja de papel, cons
 _**Figura 5: Curva característica del sensor para una superficie blanca.**_
 
 ##
+Luego, se realizaron las medidas correspondientes para una pelota de anime pintada de rojo chavista, y se consideró el circuito de acondicionamiento mostrado en la Figura 3. Así, se obtuvieron los valores mostrados en la Tabla 2, y se obtuvo que la curva descrita en la Figura 6, es similar a la propuesta por el fabricante, pero presenta una caída de voltaje aportada por el divisor de tensión. Sin embargo, el voltaje arrojado por las mediciones del sensor presenta una disminución respecto al obtenido para la hoja blanca, esto se debe a que  como el objeto es de forma esférica, la detección se realiza aproximadamente un centímetro por detras de la parte frontal, debido a que el sensor detecta un amplio rango de la luz reflejada y no basta con la cantidad reflejada por el punto más externo de la vista frontal. Además, influye la forma en que el anime absorbe la pintura, ya que el color no es parejo alrededor de la pelota.
 
 
 ![Tabla Sharp rojo](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Tabla%20de%20valores%20caracter%C3%ADsticos%20del%20Sharp%20objeto%20rojo.JPG)
 
 ![Grafico Sharp luego del canal de acondicionamiento](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20rojo.JPG)
 
+_**Figura 6: Curva característica del sensor para una superficie roja chavista.**_
 
 ##
 Luego de verificar que el voltaje no sobrepasara los 3V, se procedió a conectar el sensor con la etapa del canal de adquisición al DEMOQE, así obtener valores ADC para cada medida. Con el voltaje correspondiente a distintas distancias elegidas como referencia, se tomó el valor de ADC obtenido para cada uno. Así, se realizó una tabla para graficar los valores de distancia vs. ADC y se halló la ecuación de la tendencia exponencial de esta curva.
