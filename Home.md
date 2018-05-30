@@ -1,1 +1,1 @@
-Welcome to the Instrumentaci-n wiki!
+Welcome to the Instrumentación wiki!
