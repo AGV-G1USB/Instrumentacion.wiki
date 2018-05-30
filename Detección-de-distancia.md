@@ -33,13 +33,22 @@ Inicialmente, se conoce que el voltaje máximo que proporciona el sensor, puede 
 
 _**Figura 3: Conexiones del sensor.**_
 ##
-Una de las características de este sensor, es que para distancias menores a 10cm los valores de tensión obtenidos tienen altas variaciones y por lo tanto no se suele utilizar este rango de distancias como referencia. Estas variaciones se observan en la Fig. 5.
+La curva característica del sensor propuesta por el fabricante para papel blanco y papel gris, decribe que para distancias menores a 10cm los valores de tensión obtenidos tienen altas variaciones y por lo tanto no se suele utilizar este rango de distancias como referencia para la detección del objeto. Estas variaciones se observan en la Figura 4.
 
+![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Curva%20caracter%C3%ADstica%20del%20sensor%20de%20proximidad.png)
+
+_**Figura 4: Curva característica del sensor.**_
+
+En este caso, se realizó la caracterización del sensor para dos objetos distintos a fin de comparar el comportamiento del sensor ante distintas estimulaciones ópticas dependientes de las características de forma, color y tipo de material. 
+
+Primero, se realizaron las medidas correspondientes para una hoja de papel, considerando el circuito de acondicionamiento mostrado en la Figura 3. Así, se obtuvieron los valores mostrados en la Tabla 1, y se obtuvo que la curva descrita en la Figura 5, es similar a la propuesta por el fabricante, pero presenta una caída de voltaje aportada por el divisor de tensión. 
 
 ![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Tabla%20de%20valores%20caracter%C3%ADsticos%20del%20Sharp%20objeto%20blanco.JPG)
 
 ##
 ![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20blanco.JPG)
+
+_**Figura 5: Curva característica del sensor para una superficie blanca.**_
 
 ##
 Los valores de tensión obtenidos sobrepasan los 3V, por lo que se debe pasar este sensor por el canal de acondicionamiento y de esta manera tener valores de tensión menores, así proteger el DEMOQE.
