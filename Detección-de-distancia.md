@@ -18,12 +18,12 @@ _**Datasheet 2: Características del Sensor infrarrojo Sharp**_
 
 ![Diagrama Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Diagrama%20de%20Bloques%20de%20Sharp.JPG)
 
-_**Figura 2: Diagrama de Bloques del Sensor Infrarrojo Sharp(Imagen)**_
+_**Figura 1: Diagrama de Bloques del Sensor Infrarrojo Sharp(Imagen)**_
 ##
 
 ![Conexiones Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Sharp%20Conexiones.JPG)
 
-_**Figura 3: Imagen del Sensor Infrarrojo Sharp (Imagen)**_
+_**Figura 2: Imagen del Sensor Infrarrojo Sharp (Imagen)**_
 ##
 
 Inicialmente, se conoce que el voltaje máximo que proporciona el sensor, puede llegar a 3.3V, por lo que se debe utilizar un circuito de acondicionamiento para verificar que no sobrepase los 3V que soporta el Microcontrolador. Se utilizó la siguiente configuración:
@@ -31,9 +31,9 @@ Inicialmente, se conoce que el voltaje máximo que proporciona el sensor, puede 
 ##
 ![Conexiones Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/pines%20Sharp.JPG)
 
-_**Figura 4: Conexiones del sensor.**_
+_**Figura 3: Conexiones del sensor.**_
 ##
-Una de las características de este sensor, es que para distancias menores a 10cm los valores de tensión obtenidos tienen altas variaciones y por lo tanto no se suele utilizar este rango de distancias como referencia. Estas variaciones se observan en la Figura 
+Una de las características de este sensor es que para distancias menores a 6cm los valores de tensión obtenidos tienen altas variaciones y por lo tanto no se suele utilizar este rango de distancias como referencia. Estas variaciones se observan en la Figura 
 
 
 El proceso a seguir del sensor infrarrojo para detectar un objeto se muestra en la Fig
