@@ -35,6 +35,7 @@ _**Figura 3: Conexiones del sensor.**_
 ##
 Una de las características de este sensor es que para distancias menores a 6cm los valores de tensión obtenidos tienen altas variaciones y por lo tanto no se suele utilizar este rango de distancias como referencia. Estas variaciones se observan en la Figura 
 
+![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Curva%20caracter%C3%ADstica%20del%20sensor%20de%20proximidad.png)
 
 El proceso a seguir del sensor infrarrojo para detectar un objeto se muestra en la Fig
 
