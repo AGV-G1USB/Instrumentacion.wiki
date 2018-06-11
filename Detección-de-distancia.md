@@ -49,7 +49,7 @@ La ecuación exponencial obtenida es ![ecuacion color blanco](https://github.com
 
 ![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Tabla%20de%20valores%20caracter%C3%ADsticos%20del%20Sharp%20objeto%20blanco.JPG)
 
-![](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20blanco.JPG)
+![](https://github.com/AGV-G1USB/Instrumentacion/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20blanco.jpg)
 
 _**Figura 5: Curva característica del sensor para una superficie blanca.**_
 
@@ -60,7 +60,7 @@ La ecuación exponencial obtenida es ![ecuacion color rojo chavista](https://git
 
 ![Tabla Sharp rojo](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Tabla%20de%20valores%20caracter%C3%ADsticos%20del%20Sharp%20objeto%20rojo.JPG)
 
-![Grafico Sharp luego del canal de acondicionamiento](https://github.com/AGV-G1USB/Instrumentaci-n/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20rojo.JPG)
+![Grafico Sharp color rojo](https://github.com/AGV-G1USB/Instrumentacion/blob/master/Grafico%20Caracter%C3%ADstica%20del%20Sharp%20objeto%20rojo.jpg)
 
 _**Figura 6: Curva característica del sensor para una superficie roja chavista.**_
 
