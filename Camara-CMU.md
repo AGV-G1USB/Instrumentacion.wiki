@@ -1,4 +1,4 @@
-Se contará con una cámara CMU-CAM v1, que consta de un microcontrolador SX28 conectado a una cámara OV6620 Omnivision CMOS, y en conjunto permiten extraer datos de la cámara y ser enviados a otro dispositivo vía puerto serial. [2]. Entre las características de esta cámara, se tienen:
+Se contará con una cámara CMU-CAM v1, que consta de un microcontrolador SX28 conectado a una cámara OV6620 Omnivision CMOS, y en conjunto permiten extraer datos de la cámara y ser enviados a otro dispositivo vía puerto serial. Entre las características de esta cámara, se tienen:
 
 * Resolución 80x143.
 * 17 fotogramas por segundo.
