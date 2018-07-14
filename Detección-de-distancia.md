@@ -69,3 +69,6 @@ _**Figura 6: Curva característica del sensor para una superficie roja chavista.
 En la Figura 7, se muestra el algoritmo que permite la detección de objetos con el sensor Sharp, una vez que está dispuesto en el AGV.
 
 ![](https://github.com/AGV-G1USB/Instrumentacion/blob/master/Diagrama%20de%20Flujo%20del%20sensor%20de%20proximidad.png)
+
+##
+[Regresar a la página anterior](https://github.com/AGV-G1USB/Instrumentacion/wiki)
