@@ -30,3 +30,7 @@ Posteriormente, se envía el comando TC, con los parámetros de color mínimos y
 * x2: el valor X de la esquina derecha. 
 * y2: el valor X de la esquina derecha.
 * pixels: cantidad de pixeles detectados.
+
+
+##
+[Regresar a la página anterior](https://github.com/AGV-G1USB/Instrumentacion/wiki)
