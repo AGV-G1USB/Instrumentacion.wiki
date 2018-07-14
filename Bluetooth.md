@@ -26,6 +26,8 @@ Algunas de las características de la Antena:
 
 ![Bluetooth](https://github.com/AGV-G1USB/Instrumentacion/blob/master/Imagen%20Bluetooth.PNG)
 
+Para configurar el Bluetooth se presiona el boton de _RESET_, se enciende y se le coloca el nombre y la clave. Luego, se procedió a mandar datos por serial, por lo que se utilizó la libreria _Serial_ de Python.
+
 
 ##
 [Regresar a la página anterior](https://github.com/AGV-G1USB/Instrumentacion/wiki)
