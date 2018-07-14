@@ -5,4 +5,5 @@ Esta aplicación recibe el video de una cámara o una imagen, estos deben tener 
 
 ![](https://github.com/AGV-G1USB/Instrumentacion/blob/master/Color%20Ball%20Tracker.jpeg)
 
+#
 [Regresar a la página anterior](https://github.com/AGV-G1USB/Instrumentacion/wiki)
