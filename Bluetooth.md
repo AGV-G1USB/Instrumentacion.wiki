@@ -26,3 +26,6 @@ Algunas de las características de la Antena:
 
 ![Bluetooth](https://github.com/AGV-G1USB/Instrumentacion/blob/master/Imagen%20Bluetooth.PNG)
 
+
+##
+[Regresar a la página anterior](https://github.com/AGV-G1USB/Instrumentacion/wiki)
