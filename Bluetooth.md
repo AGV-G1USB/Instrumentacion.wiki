@@ -1,6 +1,6 @@
 En principio, la comunicación entre las cámaras aérea y frontal con el microcontrolador será vía cable serial para recibir los datos enviados por las cámaras o en sentido contrario, para así tener un mejor manejo de los datos.
  
-Se requiere que el vehículo llegue a estar desconectado completamente de cualquier tipo de conexión, es por esto que se cuenta con un adaptador serial eb501-SER OEM Bluetooth [4] a bordo del vehículo con una antena WCR2400 [5], para que este pueda recibir información de la PC de manera inalámbrica.
+Se requiere que el vehículo llegue a estar desconectado completamente de cualquier tipo de conexión, es por esto que se cuenta con un adaptador serial eb501-SER OEM Bluetooth a bordo del vehículo con una antena WCR2400, para que este pueda recibir información de la PC de manera inalámbrica.
 
 Algunas de las características del Bluetooth:
 
@@ -24,5 +24,5 @@ Algunas de las características de la Antena:
 * El embrague permite una rotación de 360.
 * Elemento flexible
 
-
+![Bluetooth](https://github.com/AGV-G1USB/Instrumentacion/blob/master/Imagen%20Bluetooth.PNG)
 
